@@ -1,0 +1,6 @@
+0 Rh6 x Bh7 x Kg6 Bf8 Ng8 Rh8 x x x x Pe7 Pf6 Pg7 Ph5
+0 Rh6 x x Qh7 Kg6 Bf8 Ng8 Rh8 Pa5 x x x Pe7 Pf6 Pg7 Ph5
+0 Rh6 x x Qh7 Kg6 Bf8 Ng8 Rh8 x x x x Pe7 Pf6 Pg7 Ph5
+0 x x Bh7 x Kg6 Bf8 Ng8 Rh6 Pa7 x x x Pe7 Pf6 Pg7 Ph5
+0 x x Bh7 x Kg6 Bf8 Ng8 Rh6 x x Pc5 x Pe7 Pf6 Pg7 Ph5
+0 x x Bh7 x Kg6 Bf8 Ng8 Rh6 x x x x Pe7 Pf6 Pg7 Ph5

@@ -1,0 +1,14 @@
+Krug-Krutwig, Wewelsburg 2003 | a2a4 a7a5 h2h4 h7h5 a1a3 e7e6 a3h3 d8g5 f2f3 g5d2 e1f2 d2c2 d1d2 c2b2 d2f4 b2b1 f4h2 b1c1 f2g3 c1e3
+Gutzmann-Bein, Osterode 1998 | h2h4 e7e5 c2c4 d7d5 d1b3 d5c4 e2e4 c4b3 a2b3 d8h4 a1a4 h4h1 g2g4 c8g4 g1f3 g4f3 b1a3 f8a3 a4b4 a3b4
+Morkar_the_Northman 2023, post 5 | e2e4 e7e5 c2c3 d8h4 d1f3 h4f2 e1d1 f2g1 a2a4 g1h2 a1a3 h2g2 f1c4 g2h1 d1c2 h1f3 c4a2 a7a5 c2b3 f3d3
+Morkar_the_Northman 2023, post 7 | b1a3 e7e6 h2h4 d8g5 f2f3 g5d2 e1f2 d2d1 c1f4 d1a1 h1h3 a1b2 c2c3 b2c3 f4c7 f8a3 c7h2 h7h5 f2g3 c3e3
+Morkar_the_Northman 2023, post 8 | e2e3 b8a6 d1g4 f7f6 g4d7 e8f7 d7d8 c8f5 d8a8 h7h5 a8b7 c7c6 b7c6 h8h6 h2h4 f5h7 c6e6 f7g6 f1a6
+Upmark-Johansson, Borlange 1995 | c2c4 h7h5 h2h4 a7a5 d1a4 a8a6 a4a5 a6h6 a5c7 f7f6 c7d7 e8f7 d7b7 d8d3 b7b8 d3h7 b8c8 f7g6 c8e6
+puzzleprime.com 2020 | h2h4 h7h5 c2c4 a7a5 d1a4 a8a6 a4a5 a6h6 a5c7 f7f6 c7d7 e8f7 d7b7 d8d3 b7b8 d3h7 b8c8 f7g6 c8e6
+Tischbierek-Paehtz, Bad Blankenburg 1990 | d2d4 d7d6 d1d2 e7e5 h2h3 e5e4 d2f4 f7f5 f4h2 c7c5 a2a4 c8e6 a1a3 f8e7 a3g3 d8a5 b1d2 e6b3 c2c4 e7h4 f2f3 e4e3 d4d5 f5f4
+Schlindwein-Kountz, Baden 1991 | d2d4 e7e5 d1d2 e5e4 d2f4 f7f5 h2h3 f8b4 b1d2 d7d6 a2a4 b4a5 a1a3 c8e6 f4h2 d8h4 a3g3 e6b3 c2c4 c7c5 d4d5 f5f4 f2f3 e4e3
+Schmaltz-Schlindwein, 1991 | d2d4 e7e5 d1d2 e5e4 d2f4 f7f5 h2h3 f8b4 b1d2 d7d6 a2a4 a7a5 f4h2 d8h4 a1a3 c8e6 a3g3 e6b3 c2c4 c7c5 d4d5 f5f4 f2f3 e4e3
+Sprotte-Albrecht, Berlin 1987 | e2e4 d7d5 e4e5 d5d4 c2c3 f7f6 d1f3 e8f7 f3b7 d8d5 e1d1 d5g2 d1c2 g2f1 b7c8 f1g1 c8b8 a8b8 h1g1 b8b3 g1g6 b3a3 g6h6 g7h6 b2a3 f7g7 c2b2 d4d3 e5e6 a7a5 h2h4 a5a4 h4h5 c7c5 f2f4 c5c4 f4f5
+Sibilio-Mariotti, Ravenna 1982 | e2e4 e7e6 g1f3 d7d5 e4e5 c7c5 b2b4 c5b4 d2d4 g8h6 a2a3 b4a3 c2c3 h6f5 b1a3 b8c6 a3b5 a7a6 g2g4 c8d7 c1g5 f8e7 g4f5 a6b5 f5e6 f7e6 a1a8 d8a8 h1g1 a8a3 f1b5 e7g5 g1g5 a3c3 e1f1 e8g8 b5c6 d7c6 f1g2 c6a4 d1e2 a4c2 f3e1 c2e4 f2f3 f8f3 e1f3 e4f3 e2f3 c3d2 g2h3 d2g5 f3f8 g8f8
+Double stalemate, 18 moves (Enzo Minerva) | c2c4 d7d5 d1b3 c8h3 g2h3 f7f5 b3b7 e8f7 b7a7 f7g6 f2f3 c7c5 a7e7 a8a2 e1f2 a2b2 e7g7 g6h5 g7g8 b2b1 a1b1 h5h4 g8h8 h7h5 h8h6 f8h6 b1b8 h6e3 d2e3 d8b8 f2g2 b8f4 e3f4 d5d4 c1e3 d4e3
+Sam Loyd, all 32 men on the board | d2d4 d7d6 d1d2 e7e5 a2a4 e5e4 d2f4 f7f5 h2h3 f8e7 f4h2 c8e6 a1a3 c7c5 a3g3 d8a5 b1d2 e7h4 f2f3 e6b3 d4d5 e4e3 c2c4 f5f4
