@@ -59,7 +59,7 @@ For the last 6 setups every game is written down and replayed. Two programs do a
 
 ## How to run it
 
-You need a C++17 compiler, Rust and make. The replay of the games also needs [python-chess](https://github.com/niklasf/python-chess) (`pip install chess`).
+You need a C++17 compiler, Rust and make. The replay of the games also needs [python-chess](https://github.com/niklasf/python-chess) (`pip install chess`). Tested on macOS; the C++ part also on Ubuntu Linux.
 
     make
     ./test.sh                                         # about two minutes
@@ -72,7 +72,8 @@ You need a C++17 compiler, Rust and make. The replay of the games also needs [py
 
 ## What was checked
 
-**Complete runs, 24 December 2026.** Both programs searched every setup for up to 18 plies on an Apple M1 Max, and for 19 plies on rented machines (the main run took 94 minutes with 215 processor threads). They listed the same setups and found stalemates in the same 6.
+**Complete runs, 24 December 2026.** Both programs went through every setup, for up to 18 plies on an Apple M1 Max, and for 19 plies on rented machines (the main run took 94 minutes with 215 processor threads). They listed the same setups and found stalemates in the same 6.
+Before its search each program applies stricter versions of the tests in steps 1 and 2, so some of the setups counted above are ruled out without a search.
 
 **Codex's check, 24 and 25 December 2026.**
 
@@ -89,7 +90,7 @@ You need a C++17 compiler, Rust and make. The replay of the games also needs [py
 4. One paragraph of `METHOD.md` left out two conditions that both programs do apply.
 
 The Rust program now also compares whole positions, in the way Codex's copy does. In a sample of 2,183 setups of the 19-ply list it visited exactly as many positions as that copy in each setup, with the same results.
-For 408 other setups the corrected C++ search did the same as the version of the complete run.
+In another sample, of 408 setups, the corrected C++ search did the same as the version of the complete run.
 
 **Other tests.** `test.sh` also tries the rules on random real games and on real and artificial stalemates: nothing that really happened may be refused. The folder `checks/` has searches near the known games that use none of the rules, stalemates from starting positions with most of Black's men missing,
 and published stalemates. Every 19-ply stalemate that a short search found in earlier publications is in the list (`checks/published.py`).
