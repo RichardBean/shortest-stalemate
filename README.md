@@ -7,8 +7,8 @@ The programs in this repository show two things about legal chess games. (A ply 
 
 So Sam Loyd's stalemate after White's tenth move (*Le Sphinx*, October 1866) is as short as possible. All 14 positions as diagrams: https://richardbean.id.au/chess/stalemates.html
 
-**Who did what.** Claude (Anthropic's AI model, Opus 5.6) devised the method, wrote and ran the programs and wrote this text, at Richard Bean's request, from 23 to 25 December 2026. Codex, OpenAI's coding agent, then checked the
-method, the programs and the results, also at his request, and confirmed both statements. Richard Bean has not checked the programs, and no other person has reviewed them yet.
+**Who did what.** Claude (Anthropic's AI model, Opus 5.6) devised the method, wrote and ran the programs and wrote this text. Codex, OpenAI's coding agent, then checked the method, the programs and the results, and confirmed both statements.
+All of this was done at Richard Bean's request from 23 to 25 December 2026. Richard Bean has not checked the programs, and no other person has reviewed them yet.
 
 ## The 14 positions
 
