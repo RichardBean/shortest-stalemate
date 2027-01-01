@@ -10,6 +10,8 @@ So Sam Loyd's stalemate after White's tenth move (*Le Sphinx*, October 1866) is 
 **Who did what.** Claude (Anthropic's AI model, Opus 5.6) devised the method, wrote and ran the programs and wrote this text. Codex, OpenAI's coding agent, then checked the method, the programs and the results, and confirmed both statements.
 All of this was done at Richard Bean's request from 23 to 25 December 2026. Richard Bean has not checked the programs, and no other person has reviewed them yet.
 
+**A separate proof.** Tadayoshi Kamegai has proved statement 1 in [Lean 4](https://lean-lang.org/), a program that verifies mathematical proofs: https://github.com/Apiros3/stalemate19. It was worked out at the same time as this work, and separately. It does not count the games of 19 plies.
+
 ## The 14 positions
 
 After 19 plies White has made 10 moves and Black 9, so Black is always the side that is stalemated. These 19 men stand on the same squares in all 14 positions:
@@ -99,7 +101,7 @@ and published stalemates. Every 19-ply stalemate that a short search found in ea
 
 * **The rules in `METHOD.md`.** Both programs use them, and so did Codex's repetition of the complete search. The best further check would be a program by somebody else, written from `METHOD.md` alone: its counts can be compared with the table above, and at 7 + 7 and 8 + 8 that takes seconds.
 * **Keys.** The C++ program recognises repeated positions by a 120-bit number, not by the whole position. Codex puts the chance of a mix-up in a run of this size at about 1 in 17,000,000,000,000,000. The Rust program compares whole positions.
-* Nothing here has been verified formally.
+* Nothing here has been verified formally. Kamegai's separate proof in Lean 4 (see the top) covers statement 1, but not statement 2.
 
 ## Files
 
